@@ -26,7 +26,7 @@ client.once("ready", function () {
 
     // Evaluación del feature flag
     client.variation(
-      "feat-new-menu",
+      "new-menu-features",
       context,
       false, // Valor por defecto si el flag no existe
       function (err, showFeature) {
